@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>يوسف التوني | Yusef Altony — الروابط والمشاريع</title>
+<meta name="description" content="مطور أدوات AI وتطبيقات وموشن بالكود ⚡ صاحب برنامج AgRemote (تحكّم في جهازك من موبايلك) 📱">
+<meta name="theme-color" content="#070A12">
+
+<!-- Open Graph / WhatsApp / Instagram Preview -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bdalnbyasma268-sketch.github.io/">
+<meta property="og:title" content="يوسف التوني | Yusef Altony">
+<meta property="og:description" content="مطور أدوات AI وتطبيقات وموشن بالكود ⚡ صاحب برنامج AgRemote — البرنامج والمشاريع المفتوحة">
+<meta property="og:image" content="https://bdalnbyasma268-sketch.github.io/assets/og-banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://bdalnbyasma268-sketch.github.io/assets/og-banner.png">
+
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Inter:wght@600;700;800;900&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg-deep: #070A12;
+    --bg-card: rgba(16, 23, 39, 0.78);
+    --bg-card-hover: rgba(22, 32, 54, 0.94);
+    --border: rgba(148, 163, 184, 0.16);
+    --border-bright: rgba(57, 187, 245, 0.45);
+    --ink: #F8FAFC;
+    --ink-2: #CBD5E1;
+    --ink-3: #94A3B8;
+    --cobalt: #1653FC;
+    --blue: #2781FB;
+    --cyan: #39BBF5;
+    --radius: 18px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    min-height: 100%;
+    background: var(--bg-deep);
+    color: var(--ink);
+    font-family: "Cairo", "Inter", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  body {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    padding: 36px 16px 44px;
+    background:
+      radial-gradient(ellipse 680px 380px at 50% 0%, rgba(22, 83, 252, 0.24) 0%, rgba(57, 187, 245, 0.08) 45%, transparent 74%),
+      radial-gradient(ellipse 520px 320px at 85% 92%, rgba(57, 187, 245, 0.12) 0%, transparent 70%),
+      linear-gradient(180deg, #090E1B 0%, #070A12 52%, #05070E 100%);
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+      linear-gradient(rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: radial-gradient(circle at 50% 24%, rgba(0, 0, 0, 0.9), transparent 78%);
+    -webkit-mask-image: radial-gradient(circle at 50% 24%, rgba(0, 0, 0, 0.9), transparent 78%);
+  }
+
+  .wrap {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+  }
+
+  /* Profile Header */
+  .hero {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    margin-bottom: 4px;
+  }
+
+  .avatar-ring {
+    position: relative;
+    width: 112px;
+    height: 112px;
+    border-radius: 50%;
+    padding: 3px;
+    background: linear-gradient(135deg, var(--cyan), var(--cobalt));
+    box-shadow: 0 0 38px rgba(39, 129, 251, 0.36), 0 12px 28px rgba(0, 0, 0, 0.55);
+  }
+
+  .avatar-ring img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    background: #0B0F1A;
+  }
+
+  .handle-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: rgba(22, 83, 252, 0.14);
+    border: 1px solid rgba(57, 187, 245, 0.30);
+    color: #7DD3FC;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 13px;
+    font-weight: 600;
+    direction: ltr;
+  }
+
+  .handle-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--cyan);
+    box-shadow: 0 0 8px var(--cyan);
+  }
+
+  h1 {
+    font-size: 27px;
+    font-weight: 900;
+    letter-spacing: 0;
+    line-height: 1.2;
+  }
+
+  h1 .en {
+    display: inline-block;
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+    font-size: 17px;
+    color: var(--ink-3);
+    margin-inline-start: 6px;
+    direction: ltr;
+  }
+
+  .bio {
+    background: rgba(15, 22, 38, 0.65);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 14px 18px;
+    width: 100%;
+    line-height: 1.75;
+    font-size: 15.5px;
+    color: var(--ink-2);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .bio strong {
+    color: var(--ink);
+    font-weight: 800;
+  }
+
+  .bio-link-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 6px;
+    color: #7DD3FC;
+    text-decoration: none;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 13.5px;
+    font-weight: 600;
+    direction: ltr;
+    padding: 3px 10px;
+    border-radius: 8px;
+    background: rgba(57, 187, 245, 0.10);
+    border: 1px solid rgba(57, 187, 245, 0.24);
+    transition: background 0.18s ease, border-color 0.18s ease;
+  }
+
+  .bio-link-inline:hover {
+    background: rgba(57, 187, 245, 0.18);
+    border-color: rgba(57, 187, 245, 0.5);
+  }
+
+  /* Links Stack */
+  .section-label {
+    width: 100%;
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--ink-3);
+    padding: 4px 6px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .links {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .card {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    padding: 15px 16px;
+    border-radius: var(--radius);
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    color: var(--ink);
+    text-decoration: none;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+  }
+
+  .card:hover, .card:focus-visible {
+    transform: translateY(-2px);
+    background: var(--bg-card-hover);
+    border-color: var(--border-bright);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.42), 0 0 24px rgba(22, 83, 252, 0.18);
+    outline: none;
+  }
+
+  .card.featured {
+    background: linear-gradient(135deg, rgba(22, 83, 252, 0.92) 0%, rgba(39, 129, 251, 0.88) 55%, rgba(25, 118, 210, 0.92) 100%);
+    border: 1px solid rgba(125, 211, 252, 0.55);
+    box-shadow: 0 12px 32px rgba(22, 83, 252, 0.34);
+  }
+
+  .card.featured:hover {
+    background: linear-gradient(135deg, #1d5cff 0%, #348dff 55%, #2383e8 100%);
+    box-shadow: 0 16px 36px rgba(22, 83, 252, 0.48);
+  }
+
+  .card.featured .card-sub {
+    color: rgba(248, 250, 252, 0.90);
+  }
+
+  .card.featured .card-ico {
+    background: rgba(255, 255, 255, 0.18);
+    border-color: rgba(255, 255, 255, 0.32);
+    color: #fff;
+  }
+
+  .card.featured .card-arrow {
+    color: #fff;
+  }
+
+  .card-ico {
+    width: 46px;
+    height: 46px;
+    border-radius: 13px;
+    background: rgba(57, 187, 245, 0.10);
+    border: 1px solid rgba(57, 187, 245, 0.22);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: #7DD3FC;
+  }
+
+  .card-ico svg {
+    width: 23px;
+    height: 23px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .card-body {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .card-title {
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.3;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .badge {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.16);
+    color: #fff;
+    direction: ltr;
+  }
+
+  .badge.oss {
+    background: rgba(57, 187, 245, 0.14);
+    color: #7DD3FC;
+    border: 1px solid rgba(57, 187, 245, 0.28);
+  }
+
+  .card-sub {
+    font-size: 13px;
+    color: var(--ink-3);
+    margin-top: 3px;
+    line-height: 1.45;
+  }
+
+  .card-arrow {
+    color: var(--ink-3);
+    flex-shrink: 0;
+    transition: transform 0.18s ease;
+  }
+
+  .card:hover .card-arrow {
+    transform: translateX(-3px);
+    color: var(--cyan);
+  }
+
+  /* Footer */
+  .footer {
+    width: 100%;
+    margin-top: 10px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(148, 163, 184, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    color: var(--ink-3);
+    font-size: 12.5px;
+  }
+
+  .copy-btn {
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--ink-2);
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+
+  .copy-btn:hover {
+    background: rgba(57, 187, 245, 0.14);
+    border-color: var(--border-bright);
+    color: #fff;
+  }
+
+  @media (max-width: 400px) {
+    body { padding: 24px 12px 36px; }
+    h1 { font-size: 23px; }
+    .bio { font-size: 14.5px; padding: 12px 14px; }
+    .card { padding: 13px 13px; gap: 12px; }
+    .card-title { font-size: 15px; }
+  }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="avatar-ring">
+        <img src="assets/logo.png" alt="شعار يوسف التوني yusefaltony">
+      </div>
+      <div class="handle-pill">
+        <span class="handle-dot"></span>
+        <span>@yusefaltony · TonyTek</span>
+      </div>
+      <h1>يوسف التوني <span class="en">Yusef Altony</span></h1>
+      <div class="bio">
+        <div><strong>مطور أدوات AI وتطبيقات وموشن بالكود ⚡</strong></div>
+        <div>صاحب برنامج <strong>AgRemote</strong> (تحكّم في جهازك من موبايلك) 📱</div>
+        <a class="bio-link-inline" href="https://github.com/bdalnbyasma268-sketch" target="_blank" rel="noopener">
+          💻 github.com/bdalnbyasma268-sketch ↗
+        </a>
+      </div>
+    </section>
+
+    <div class="section-label">
+      <span>الروابط الرئيسية</span>
+      <span style="font-family:'JetBrains Mono',monospace;direction:ltr;font-weight:500">DIRECT LINKS</span>
+    </div>
+
+    <section class="links">
+      <!-- Featured: AgRemote Official Ready App -->
+      <a class="card featured" href="https://agremote.tonytek.store" target="_blank" rel="noopener">
+        <div class="card-ico">
+          <svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M12 18h.01"/><path d="M10 6h4"/></svg>
+        </div>
+        <div class="card-body">
+          <div class="card-title">
+            <span>تحميل برنامج AgRemote الجاهز</span>
+            <span class="badge">لينك ثابت</span>
+          </div>
+          <div class="card-sub">تحكّم في Antigravity IDE من موبايلك لويندوز ولينكس وماك — agremote.tonytek.store</div>
+        </div>
+        <div class="card-arrow">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        </div>
+      </a>
+
+      <!-- GitHub Account -->
+      <a class="card" href="https://github.com/bdalnbyasma268-sketch" target="_blank" rel="noopener">
+        <div class="card-ico">
+          <svg viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+        </div>
+        <div class="card-body">
+          <div class="card-title">
+            <span>حسابي على GitHub</span>
+            <span class="badge oss">Open Source</span>
+          </div>
+          <div class="card-sub">كل مشاريعي وأكوادى المفتوحة المصدر جاهزة للتجربة والتحميل</div>
+        </div>
+        <div class="card-arrow">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        </div>
+      </a>
+    </section>
+
+    <div class="section-label">
+      <span>المشاريع المفتوحة المصدر</span>
+      <span style="font-family:'JetBrains Mono',monospace;direction:ltr;font-weight:500">REPOSITORIES</span>
+    </div>
+
+    <section class="links">
+      <!-- AgRemote Open Source v1 -->
+      <a class="card" href="https://github.com/bdalnbyasma268-sketch/agremote-opensource" target="_blank" rel="noopener">
+        <div class="card-ico">
+          <svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        </div>
+        <div class="card-body">
+          <div class="card-title">
+            <span>AgRemote — النسخة المفتوحة v1.0</span>
+            <span class="badge oss">Python</span>
+          </div>
+          <div class="card-sub">الكود المصدري النقي للنسخة الأولى من AgRemote (بدون ملفات تنفيذية)</div>
+        </div>
+        <div class="card-arrow">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        </div>
+      </a>
+
+      <!-- Hares Al-Net -->
+      <a class="card" href="https://github.com/bdalnbyasma268-sketch/hares-al-net" target="_blank" rel="noopener">
+        <div class="card-ico">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <div class="card-body">
+          <div class="card-title">
+            <span>تطبيق حارس النت للأندرويد</span>
+            <span class="badge oss">Kotlin</span>
+          </div>
+          <div class="card-sub">جدار حماية VPN محلي يقيس استهلاك الإنترنت ويوقف التطبيقات عدا واتساب</div>
+        </div>
+        <div class="card-arrow">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        </div>
+      </a>
+
+      <!-- Arabic Study Motivation -->
+      <a class="card" href="https://github.com/bdalnbyasma268-sketch/arabic-study-motivation" target="_blank" rel="noopener">
+        <div class="card-ico">
+          <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        </div>
+        <div class="card-body">
+          <div class="card-title">
+            <span>فيلم «نَبْضُ الإِنجاز» — موشن بالكود</span>
+            <span class="badge oss">GSAP + SVG</span>
+          </div>
+          <div class="card-sub">فيلم موشن جرافيك عربي تحفيزي مبني 100% بالكود من الصفر بدون After Effects</div>
+        </div>
+        <div class="card-arrow">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        </div>
+      </a>
+    </section>
+
+    <footer class="footer">
+      <span style="direction:ltr;font-family:'Inter',sans-serif">© 2026 Yusef Altony · TonyTek</span>
+      <button class="copy-btn" id="copyBtn" type="button">نسخ رابط الصفحة 🔗</button>
+    </footer>
+  </main>
+
+  <script>
+    const btn = document.getElementById('copyBtn');
+    btn.addEventListener('click', () => {
+      const url = window.location.href;
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(url).then(() => {
+          btn.textContent = 'تم نسخ الرابط ✓';
+          setTimeout(() => { btn.textContent = 'نسخ رابط الصفحة 🔗'; }, 1800);
+        });
+      }
+    });
+  </script>
+</body>
+</html>
